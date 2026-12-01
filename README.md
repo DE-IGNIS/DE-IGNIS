@@ -9,7 +9,7 @@ I'm a Computer Science and Engineering student who loves trying out new things ,
 - **AI/ML:** Pandas, PyTorch, TensorFlow, scikit-learn
 - **DevOps & Tools:** Git, Docker, Postman, Vercel, Render, GitHub Actions, Zapier, Jules, Eraser (Documentation) , Stitch (Google), n8n, GraphQL
 
-### 📚 Beyond Coding
+## 📚 Beyond Coding
 When I step away from the keyboard, I'm usually reading, solving Rubik's cubes, or getting lost in a video game and netflix documenteries
 ---
 
